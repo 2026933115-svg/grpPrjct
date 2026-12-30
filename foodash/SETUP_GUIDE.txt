@@ -1,0 +1,33 @@
+=================================================================
+FooDash — FOOD ORDERING SYSTEM (CSC574 UiTM PERLIS)
+Company: FooDash© Sdn. Bhd.
+=================================================================
+
+1. RUN LOCALLY ON XAMPP (WINDOWS / MAC)
+-----------------------------------------------------------------
+Step 1: Copy the entire `FooDash` folder into `C:\xampp\htdocs\FooDashorder`
+Step 2: Open XAMPP Control Panel and start BOTH `Apache` and `MySQL`.
+Step 3: Open http://localhost/phpmyadmin in your browser.
+Step 4: Click "Import" -> Choose `FooDashorder/database/FooDashorder_db.sql` -> Click "Go".
+        (This automatically creates `FooDashorder_db`, all 5 tables, and sample data.)
+Step 5: Visit http://localhost/FooDashorder/ in your browser.
+
+2. DEMO LOGIN ACCOUNTS
+-----------------------------------------------------------------
+Admin    : admin@FooDashperlis.com         | Password: admin123
+Customer : aisyah@student.uitm.edu.my   | Password: customer123
+Customer : hakimi@student.uitm.edu.my   | Password: customer123
+
+3. PUBLISH ONLINE (REQUIRED FOR FULL RUBRIC MARKS — INFINITYFREE)
+-----------------------------------------------------------------
+Step 1: Sign up for a free PHP/MySQL account at https://www.infinityfree.com/
+Step 2: Create a subdomain (e.g., FooDashorder-perlis.rf.gd) and open Control Panel.
+Step 3: Go to "MySQL Databases" -> Create a database (e.g., if0_xxxxx_FooDashorder).
+Step 4: Open phpMyAdmin in Control Panel -> select your new database ->
+        Remove the first two `CREATE DATABASE` / `USE FooDashorder_db;` lines from
+        `database/FooDashorder_db.sql` and import the remaining SQL statements.
+Step 5: Edit `config/db.php` and update DB_HOST, DB_NAME, DB_USER, and DB_PASS
+        using the MySQL credentials shown in your InfinityFree panel.
+Step 6: Upload all files inside `FooDashorder/` into the `htdocs/` folder on the
+        host via File Manager or FileZilla FTP.
+Step 7: Open your live URL and test Login, Cart, CRUD, and Admin Dashboard!
